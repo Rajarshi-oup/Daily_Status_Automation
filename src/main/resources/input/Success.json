@@ -1,0 +1,43 @@
+{
+    "_links": {
+        "self": {
+            "marker": "",
+            "link": "https://r1-api.dotdigital.com/contacts/v3?data-fields=QUALIFYINGCAMPAIGN|QUALIFYINGACTIVITY|QUALIFYINGDATE|QUALIFYINGCOMMENTS|QUALIFYINGCHANNEL|QUALIFYINGPROD|LEADSTATUS|FIRSTNAME|LASTNAME|JOBTITLE|ORGNAME|ADDRESSLINE1|TOWNORCITY|COUNTRY|STATE_OR_REGION|POSTCODE&~modified=gte::2025-03-18T15:00:00Z"
+        },
+        "first": {
+            "marker": "",
+            "link": "https://r1-api.dotdigital.com/contacts/v3?data-fields=QUALIFYINGCAMPAIGN%7cQUALIFYINGACTIVITY%7cQUALIFYINGDATE%7cQUALIFYINGCOMMENTS%7cQUALIFYINGCHANNEL%7cQUALIFYINGPROD%7cLEADSTATUS%7cFIRSTNAME%7cLASTNAME%7cJOBTITLE%7cORGNAME%7cADDRESSLINE1%7cTOWNORCITY%7cCOUNTRY%7cSTATE_OR_REGION%7cPOSTCODE&~modified=gte%3a%3a2025-03-18T15%3a00%3a00Z"
+        }
+    },
+    "_items": [
+        {
+            "contactId": 217718038,
+            "status": "subscribed",
+            "created": "2025-03-18T12:16:17.948",
+            "updated": "2025-03-18T15:11:58.876",
+            "identifiers": {
+                "email": "karthikmqltest18marddtest2@oup.com",
+                "mobileNumber": "1234567890"
+            },
+            "dataFields": {
+                "ADDRESSLINE1": "GreenPark,Riverside House, Sir Thomas Longley Road",
+                "COUNTRY": "UK",
+                "FIRSTNAME": "Test",
+                "JOBTITLE": "Teacher",
+                "LASTNAME": "MQLKarthik23",
+                "LEADSTATUS": "Marketing Qualified Lead",
+                "ORGNAME": "Riverside School (Test45)",
+                "POSTCODE": "ME2 4FN",
+                "QUALIFYINGACTIVITY": "Test Mathematics 21",
+                "QUALIFYINGCAMPAIGN": "SUCCESS",
+                "QUALIFYINGCHANNEL": "Mathematics",
+                "QUALIFYINGCOMMENTS": "Test Dot digital",
+                "QUALIFYINGDATE": "2024-04-22T23:00:00Z",
+                "QUALIFYINGPROD": null,
+                "QUALIFYINGTYPE": null,
+                "STATE_OR_REGION": "Colorado",
+                "TOWNORCITY": "Rochester"
+            }
+        }
+    ]
+}

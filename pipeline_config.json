@@ -1,0 +1,33 @@
+{
+  "SERVICE_IDENTIFIER":"AutoDailyStatus",
+  "SERVICE_NAME": "AutoDailyStatus",
+  "VERSION": "v1",
+  "SB_VERSION": "3",
+  "CONTAINER_MAX_MEMORY": "1024Mi",
+  "CONTAINER_INITIAL_REQUEST_MEMORY": "512Mi",
+  "CRON_OPTION": "N",
+  "CRON_EXPR": "*/1 * * * *",
+  "ACTIVE_DEADLINE_FOR_JOB": "3300",
+  "MAX_WAIT_PERIOD_TO_START_POD": "18",
+  "KEDA_OPTION": "N",  
+  "INTEGRATION_ENDPOINT_DETAILS": [
+    {
+      "END_POINT": "",
+      "SYSTEM_TYPE": "",
+      "PROTOCOL": "",
+      "SYSTEM_DETAILS": "",
+      "COUNTRY_CODE": "",
+      "OBJECT_TYPE": ""
+    },
+    {
+      "END_POINT": "TARGET",
+      "SYSTEM_TYPE": "",
+      "PROTOCOL": "",
+      "SYSTEM_DETAILS": "",
+	  "OBJECT_TYPE": "",
+      "COUNTRY_CODE": ""
+    }
+  ],
+  "HLD": "",
+  "LLD": ""
+}

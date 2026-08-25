@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Dot Digital to Salesforce Sync Notification</title>
+</head>
+<body style="font-family: Arial, sans-serif; line-height: 1.6;">
+    <p>Hi,</p>
+
+    <p>
+    	
+    	There was an error during the Dot Digital to Salesforce sync at <strong>${headers.dateTimeStamp}</strong>, 
+    	which caused some leads to fail. Please find a link to the error log below. 
+    	It contains the list of affected leads:🔗<a href="${headers.sharepointDownloadURL}" target="_blank">${headers.fileName}</a>. 
+ 
+    </p>
+
+    <p>
+ 
+        Kindly review and correct the relevant records in Dot Digital. These records will be reprocessed during the next sync activity.
+        If you do not have access to the SharePoint folder, please reach out to <em>Thomas Myatt Thomas.Myatt@oup.com</em> for assistance.
+
+    </p>
+
+
+    <p><i><strong>
+    	Kind Regards,<br>
+    	OUP Integration SDC.
+    </strong></i></p>
+</body>
+</html>
