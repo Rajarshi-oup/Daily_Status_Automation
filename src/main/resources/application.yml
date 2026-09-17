@@ -18,8 +18,8 @@ endpoints:
     sensitive: false
 hawtio:
   authenticationEnabled: false
-AZURE_BLOB_KEY: Zd9UsqcjGowc3PVIzLRcQanqU0XBRKpRiOWWSu+EWPIDJ15xZOauO8Pww7UJomvE4O7uEcG9YWZ2Xw6hOVQaEw==
-AZURE_KEYVAULT_KEY: yMxOQcYuH3dug1ZbTtOWjtR88YMkPnHnziI6V51gTEc=
+AZURE_BLOB_KEY: 
+AZURE_KEYVAULT_KEY:
 camel:
   vault:
     azure:
